@@ -1,0 +1,14 @@
+﻿  main.cpp
+C:\Users\ПОл\source\repos\4D движок\main.cpp(9,31): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\ПОл\source\repos\4D движок\main.cpp(12,25): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\ПОл\source\repos\4D движок\main.cpp(86,59): warning C4244: аргумент: преобразование "const T" в "unsigned int", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+C:\Users\ПОл\source\repos\4D движок\main.cpp(86,44): warning C4244: аргумент: преобразование "const T" в "unsigned int", возможна потеря данных
+          with
+          [
+              T=float
+          ]
+  SFML_Tutorial.vcxproj -> C:\Users\ПОл\source\repos\4D движок\Debug\SFML_Tutorial.exe
